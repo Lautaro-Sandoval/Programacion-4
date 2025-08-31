@@ -1,15 +1,15 @@
 interface Volador {
-    volar(): string;
+    volar(): void;
 }
 
 class Animal {
-    private nombre: string;
+    protected nombre: string;
 
     constructor(nombre: string) {
         this.nombre = nombre;
     }
 
-    hacerSonido(): void {}
+    hacerSonido(): void {};
 }
 
 class Pajaro extends Animal implements Volador {
@@ -20,12 +20,12 @@ class Pajaro extends Animal implements Volador {
         this.especie = especie;
     }
 
-    hacerSonido(): string {
-        return "Pío pío";
+    hacerSonido(): void {
+        console.log(`${this.especie} dice: Pio Pio`);
     }
 
-    volar(): string {
-        return "El pajaro esta volando";
+    volar(): void {
+        console.log(`${this.especie} esta volando`);
     }
 }
 
@@ -37,8 +37,8 @@ class Zorro extends Animal {
         this.especie = especie;
     }
 
-    hacerSonido(): string {
-        return "AAAuuuuuuuuuuuuuuuuuuuuu";
+    hacerSonido(): void {
+        console.log(`${this.nombre} dice: Auuuuuu`)
     }
 }
 

@@ -7,6 +7,7 @@
     "dev2": "ts-node \"Ejercicio 2/Ejercicio2.ts\"",
     "dev3": "ts-node \"Ejercicio 3/Ejercicio3.ts\"",
     "dev4": "ts-node \"Ejercicio 4/Ejercicio4.ts\"",
+    "dev5": "ts-node \"Ejercicio 5/Ejercicio5.ts\"",
     "typecheck": "tsc --noEmit",
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
